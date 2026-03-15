@@ -1,0 +1,12 @@
+pandas
+matplotlib
+scikit-learn
+pyyaml
+sentencepiece
+transformers
+datasets
+accelerate
+peft
+trl
+bitsandbytes
+jupyter
