@@ -1,4 +1,4 @@
-# ITSM Triage Copilot with LoRA Fine-Tuning
+# ITSM Triage Copilot with LoRA
 
 A lightweight GenAI project that reformulates raw IT support tickets into a **structured ITSM triage workflow**.
 The model reads a ticket and returns strict JSON with:
@@ -10,7 +10,6 @@ The model reads a ticket and returns strict JSON with:
 - `pii_redaction_applied`
 - `confidence`
 
-This repository contains the **clean final LoRA workflow only**.
 It focuses on dataset preparation, parameter-efficient fine-tuning, and evaluation of structured ITSM outputs.
 
 ## Overview
