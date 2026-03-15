@@ -96,7 +96,7 @@ After fine-tuning, the model was much better at selecting the correct specific I
 
 ```text
 ITSM Triage Copilot with LoRA/
-├── 01_itsm_triage_lora_portfolio_github.ipynb
+├── itsm_triage_lora_finetune.ipynb
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
@@ -123,7 +123,7 @@ pip install -r requirements.txt
 ### 3. Run the notebook
 Open and run:
 
-- `01_itsm_triage_lora_portfolio_github.ipynb`
+- `itsm_triage_lora_finetune.ipynb`
 
 The notebook will:
 - download the raw dataset
@@ -165,7 +165,3 @@ python scripts/eval_lora.py
 - Confidence is a placeholder target, not a calibrated uncertainty estimate
 - Some classes such as **O365** and **Active Directory** remain harder than others
 
-## Notes
-
-Large generated artifacts such as datasets, caches, checkpoints, and cloned external frameworks should not be committed to the repository.
-They can be recreated locally by running the notebook or scripts.
